@@ -30,8 +30,18 @@ I combine **production engineering** with **applied AI/ML research**, focusing o
 
 ## 🚀 Products & Platforms I've Built / Led
 
+### 🦀 [ea-skill-eval](https://github.com/Excel-Adeniyi/ea-skill-eval)
+
+After evaluating RAG answers for my MSc, I built this **Rust CLI** to test how well Claude Code and Codex CLI follow the same `SKILL.md` instructions.
+
+- Evaluated 20 responses, 10 from each assistant, against five criteria including instruction adherence and format compliance.
+- Built a Claude Code `Stop` hook so Codex can review a reply as soon as Claude finishes.
+- Compared an offline scorer with an LLM judge. In one test, a local judge gave full marks for formatting to an answer that skipped the requested numbered steps. The offline scorer caught the omission.
+
 ### 🎯 Recruitment Platform — Confidential Client *(Full-Stack Developer & Team Lead)*
+
 A high-traffic recruitment platform processing 100,000+ applicants.
+
 - **Stack:** React, Flutter, PHP/Mezzio, Python, Redis
 - **Highlights:**
   - Cut React page loads from ~30s to under 2s through rendering optimisation, pagination and lazy loading
@@ -40,7 +50,9 @@ A high-traffic recruitment platform processing 100,000+ applicants.
 - **Role:** Team lead across a five-person engineering team, 2022–2025
 
 ### 🏡 Buyence — Real-Estate Platform *(Full-Stack Engineer & Technical Lead)*
+
 A real-estate startup platform, Nov 2024–Aug 2025.
+
 - **Stack:** React, Node.js, MongoDB/Firestore, Redis, Jenkins CI/CD, SonarQube, Docker
 - **Highlights:**
   - Restructured the Node.js backend from MVC to Clean Architecture for easier testing and delivery
@@ -64,20 +76,27 @@ Designed and built the official OneWorship Scotland website as a central platfor
 - **Role:** Full-Stack Developer
 
 ### 🛒 SpotShop — Retail Inventory & Sales System
+
 A retail management system.
+
 - **Stack:** Node.js, MySQL, Redis
 - **Highlights:** Inventory tracking, transactional integrity, caching
 
 ### 💱 FlyFX — FX & Financial Microservices
+
 A multi-service financial platform.
+
 - **Stack:** Node.js, Redis-Stack, MySQL, Docker
 - **Highlights:** High-performance data access via Redis-Stack (shared caching approach with SpotShop), service isolation
 
 ### 📲 RepBuy — Open-Source Fintech Platform
+
 A Flutter + Node fintech platform for airtime, data and gift-cards.
+
 - **Stack:** Flutter, TypeScript/Express, MySQL, Redis
 - **Highlights:** Paystack and Reloadly integration, JWT and Google OAuth via Passport.js, webhook handling and transaction verification
 - **Status:** Open-source, 8 GitHub stars, 15 forks
+
 ---
 
 ## 🎓 Academic & Professional Growth
@@ -91,6 +110,7 @@ A Flutter + Node fintech platform for airtime, data and gift-cards.
 ---
 
 ## 📊 GitHub Activity
+
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=Excel-Adeniyi&rank_icon=github&include_all_commits=true&theme=swift)](https://github-stats-extended.vercel.app/api?username=Excel-Adeniyi&rank_icon=github&include_all_commits=true&theme=swift)
 [![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=Excel-Adeniyi&layout=donut&langs_count=16&theme=graywhite)](https://github-stats-extended.vercel.app/api/top-langs?username=Excel-Adeniyi&layout=donut&langs_count=16&theme=graywhite)
 
